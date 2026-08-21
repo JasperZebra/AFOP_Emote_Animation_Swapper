@@ -1,3 +1,8 @@
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/JasperZebra/AFOP_Emote_Animation_Swapper?style=for-the-badge&logo=github&color=00ffff&logoColor=white&labelColor=1a4d66)
+![Total Downloads](https://img.shields.io/github/downloads/JasperZebra/AFOP_Emote_Animation_Swapper/total?style=for-the-badge&logo=github&color=00ffff&logoColor=white&labelColor=1a4d66) 
+![Platform](https://img.shields.io/badge/platform-windows-00ffff?style=for-the-badge&logo=windows&logoColor=00ffff&labelColor=1a4d66)
+![Made for](https://img.shields.io/badge/made%20for-AVATAR:_Frontiers_of_Pandora-00ffff?style=for-the-badge&logo=gamepad&logoColor=00ffff&labelColor=1a4d66) 
+![Tool Type](https://img.shields.io/badge/type-animation%20swapper-00ffff?style=for-the-badge&logo=dance&logoColor=00ffff&labelColor=1a4d66)
 # AFOP — Emote Animation Swapper
 
 ## Usage
